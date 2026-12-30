@@ -1,0 +1,12 @@
+# 映像・フレーム・結果はリポジトリに入れない
+*.mp4
+*.mov
+*.avi
+*.mkv
+frames/
+*.csv
+result.json
+predictions.csv
+labels.csv
+__pycache__/
+.ipynb_checkpoints/
